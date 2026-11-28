@@ -196,7 +196,7 @@ https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221229467/
 #EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://epg.75969207.xyz:8443/data/icon/深圳卫视.png" group-title="4K频道",深圳卫视4K
 https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221229455/131699790.smil
 #EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" tvg-logo="https://epg.75969207.xyz:8443/data/icon/CCTV16.png" group-title="4K频道",CCTV-16奥林匹克4K
-https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221229331/74036079.smil
+https://rtp.75969207.xyz:8443/rtp/233.50.201.63:5140
 #EXTINF:-1 tvg-id="多彩文体" tvg-name="多彩文体" tvg-logo="https://epg.75969207.xyz:8443/data/icon/多彩文体.png" group-title="4K频道",多彩文体4K
 https://rtp.75969207.xyz:8443/rtp/233.50.200.52:5140
 #EXTINF:-1 tvg-id="BesTV纪录" tvg-name="BesTV纪录" tvg-logo="https://epg.75969207.xyz:8443/data/icon/BESTV.png" group-title="4K频道",BesTV纪录4K
