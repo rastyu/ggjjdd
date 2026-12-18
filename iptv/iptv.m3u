@@ -159,7 +159,7 @@ https://rtp.75969207.xyz:8443/rtp/233.50.200.174:5140
 https://rtp.75969207.xyz:8443/rtp/233.50.200.125:5140
 #EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://epg.75969207.xyz:8443/data/icon/CGTN.png" catchup="default" catchup-source="https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221228108/10000100000000060000000002707382_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="本地",CGTN
 https://rtp.75969207.xyz:8443/rtp/233.50.201.126:5140
-#EXTINF:-1,tvg-id="CCTV4K" tvg-name="CCTV4K" tvg-logo="https://epg.75969207.xyz:8443/data/icon/CCTV4K.png" group-title="4K频道",CCTV-4K
+#EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV4K" tvg-logo="https://epg.75969207.xyz:8443/data/icon/CCTV4K.png" group-title="4K频道",CCTV-4K
 https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221229486/156724272.smil?r2h-token=jkY7QXgiugFV
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://epg.75969207.xyz:8443/data/icon/浙江卫视.png" group-title="4K频道",浙江卫视4K
 https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221229473/136086103.smil?r2h-token=jkY7QXgiugFV
@@ -171,21 +171,21 @@ https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221229464/
 https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221229468/136083267.smil?r2h-token=jkY7QXgiugFV
 #EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://epg.75969207.xyz:8443/data/icon/北京卫视.png" group-title="4K频道",北京卫视4k
 https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221229453/128124469.smil?r2h-token=jkY7QXgiugFV
-#EXTINF:-1,tvg-id="4K" tvg-name="重庆卫视" tvg-logo="https://epg.75969207.xyz:8443/data/icon/重庆卫视.png" group-title="4K频道",重庆卫视4K
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://epg.75969207.xyz:8443/data/icon/重庆卫视.png" group-title="4K频道",重庆卫视4K
 https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221229492/157827807.smil?r2h-token=jkY7QXgiugFV
-#EXTINF:-1,tvg-id="4K" tvg-name="贵州卫视" tvg-logo="https://epg.75969207.xyz:8443/data/icon/贵州卫视.png" group-title="4K频道",贵州卫视4K
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://epg.75969207.xyz:8443/data/icon/贵州卫视.png" group-title="4K频道",贵州卫视4K
 https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221229478/157827709.smil?r2h-token=jkY7QXgiugFV
 #EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://epg.75969207.xyz:8443/data/icon/四川卫视.png" group-title="4K频道",四川卫视4K
 https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221229470/136083195.smil?r2h-token=jkY7QXgiugFV
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://epg.75969207.xyz:8443/data/icon/广东卫视.png" group-title="4K频道",广东卫视4K
 https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221229456/131699760.smil?r2h-token=jkY7QXgiugFV
-#EXTINF:-1,tvg-id="4K" tvg-name="天津卫视" tvg-logo="https://epg.75969207.xyz:8443/data/icon/天津卫视.png" group-title="4K频道",天津卫视4K
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://epg.75969207.xyz:8443/data/icon/天津卫视.png" group-title="4K频道",天津卫视4K
 https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221229503/157827821.smil?r2h-token=jkY7QXgiugFV
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://epg.75969207.xyz:8443/data/icon/山东卫视.png" group-title="4K频道",山东卫视4K
 https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221229467/136083251.smil?r2h-token=jkY7QXgiugFV
-#EXTINF:-1,tvg-id="4K" tvg-name="辽宁卫视" tvg-logo="https://epg.75969207.xyz:8443/data/icon/辽宁卫视.png" group-title="4K频道",辽宁卫视4K
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://epg.75969207.xyz:8443/data/icon/辽宁卫视.png" group-title="4K频道",辽宁卫视4K
 https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221229481/157827766.smil?r2h-token=jkY7QXgiugFV
-#EXTINF:-1,tvg-id="4K" tvg-name="江西卫视" tvg-logo="https://epg.75969207.xyz:8443/data/icon/江西卫视.png" group-title="4K频道",江西卫视4K
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://epg.75969207.xyz:8443/data/icon/江西卫视.png" group-title="4K频道",江西卫视4K
 https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221229489/157827853.smil?r2h-token=jkY7QXgiugFV
 #EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://epg.75969207.xyz:8443/data/icon/深圳卫视.png" group-title="4K频道",深圳卫视4K
 https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221229455/131699790.smil?r2h-token=jkY7QXgiugFV
