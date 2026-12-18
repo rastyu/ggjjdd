@@ -147,10 +147,6 @@ https://rtp.75969207.xyz:8443/rtp/233.50.201.87:5140
 https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221229479/147415924.smil
 #EXTINF:-1 tvg-id="温州经济科技" tvg-name="温州经济科技" tvg-logo="https://epg.75969207.xyz:8443/data/icon/温州经济科技.png" group-title="本地",温州经济科技
 https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221229476/147415727.smil
-#EXTINF:-1 tvg-id="多彩文体" tvg-name="多彩文体" tvg-logo="https://epg.75969207.xyz:8443/data/icon/多彩文体.png" group-title="本地",多彩文体
-https://rtp.75969207.xyz:8443/rtp/233.50.201.189:5140
-#EXTINF:-1 tvg-id="动漫秀场" tvg-name="动漫秀场" tvg-logo="https://epg.75969207.xyz:8443/data/icon/动漫秀场.png" group-title="本地",动漫秀场
-https://rtp.75969207.xyz:8443/rtp/233.50.201.184:5140
 #EXTINF:-1 tvg-id="北京纪实科教" tvg-name="北京纪实科教" tvg-logo="https://epg.75969207.xyz:8443/data/icon/北京纪实科教.png" group-title="本地",北京纪实
 https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221229419/110036300.smil
 #EXTINF:-1 tvg-id="卡酷少儿" tvg-name="卡酷少儿" tvg-logo="https://epg.75969207.xyz:8443/data/icon/卡酷少儿.png" group-title="本地",卡酷少儿
@@ -161,8 +157,6 @@ https://rtp.75969207.xyz:8443/rtp/233.50.200.169:5140
 https://rtp.75969207.xyz:8443/rtp/233.50.200.174:5140
 #EXTINF:-1 tvg-id="第一财经" tvg-name="第一财经" tvg-logo="https://epg.75969207.xyz:8443/data/icon/第一财经.png" group-title="本地",第一财经
 https://rtp.75969207.xyz:8443/rtp/233.50.200.125:5140
-#EXTINF:-1 tvg-id="东方财经" tvg-name="东方财经" tvg-logo="https://epg.75969207.xyz:8443/data/icon/东方财经.png" group-title="本地",东方财经
-https://rtp.75969207.xyz:8443/rtp/233.50.201.128:5140
 #EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://epg.75969207.xyz:8443/data/icon/CGTN.png" catchup="default" catchup-source="https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221228108/10000100000000060000000002707382_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="本地",CGTN
 https://rtp.75969207.xyz:8443/rtp/233.50.201.126:5140
 #EXTINF:-1,tvg-id="CCTV4K" tvg-name="CCTV4K" tvg-logo="https://epg.75969207.xyz:8443/data/icon/CCTV4K.png" group-title="4K频道",CCTV-4K
@@ -205,8 +199,6 @@ https://rtp.75969207.xyz:8443/rtp/233.50.200.182:5140?r2h-token=jkY7QXgiugFV
 https://rtp.75969207.xyz:8443/rtp/233.50.200.183:5140?r2h-token=jkY7QXgiugFV
 #EXTINF:-1 tvg-id="BesTV电影" tvg-name="BesTV电影" tvg-logo="https://epg.75969207.xyz:8443/data/icon/BESTV.png" group-title="4K频道",BesTV电影4K
 https://rtp.75969207.xyz:8443/rtp/233.50.200.185:5140?r2h-token=jkY7QXgiugFV
-#EXTINF:-1 tvg-id="BesTV篮球" tvg-name="BesTV篮球" tvg-logo="https://epg.75969207.xyz:8443/data/icon/BESTV.png" group-title="4K频道",BesTV篮球
-https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221229269/67227366.smil?r2h-token=jkY7QXgiugFV
 #EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" tvg-logo="https://epg.75969207.xyz:8443/data/icon/CCTV9.png" catchup="default" catchup-source="https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221228112/10000100000000060000000002633384_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="少儿",CCTV-9纪录
 https://rtp.75969207.xyz:8443/rtp/233.50.201.121:5140
 #EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" tvg-logo="https://epg.75969207.xyz:8443/data/icon/CCTV10.png" catchup="default" catchup-source="https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221228131/10000100000000060000000002633383_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}&playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="少儿",CCTV-10科教
@@ -215,8 +207,6 @@ https://rtp.75969207.xyz:8443/rtp/233.50.201.122:5140
 https://rtp.75969207.xyz:8443/rtp/233.50.201.124:5140
 #EXTINF:-1 tvg-id="浙江少儿" tvg-name="浙江少儿" tvg-logo="https://epg.75969207.xyz:8443/data/icon/浙江少儿.png" catchup="default" catchup-source="https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221229030/10000100000000060000000004799160_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="少儿",浙江少儿
 https://rtp.75969207.xyz:8443/rtp/233.50.201.138:5140
-#EXTINF:-1 tvg-id="动漫秀场" tvg-name="动漫秀场" tvg-logo="https://epg.75969207.xyz:8443/data/icon/动漫秀场.png" group-title="少儿",动漫秀场
-https://rtp.75969207.xyz:8443/rtp/233.50.201.184:5140
 #EXTINF:-1 tvg-id="卡酷少儿" tvg-name="卡酷少儿" tvg-logo="https://epg.75969207.xyz:8443/data/icon/卡酷少儿.png" group-title="少儿",卡酷少儿
 https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221229420/110036417.smil
 #EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="https://epg.75969207.xyz:8443/data/icon/金鹰卡通.png" catchup="default" catchup-source="https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221229202/59229692.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="少儿",金鹰卡通
@@ -231,5 +221,3 @@ https://rtp.75969207.xyz:8443/rtp/233.50.201.197:5140
 https://rtp.75969207.xyz:8443/rtp/233.50.201.220:5140
 #EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" tvg-logo="https://epg.75969207.xyz:8443/data/icon/CCTV16.png" group-title="体育",CCTV-16奥林匹克
 https://rtp.75969207.xyz:8443/rtp/233.50.201.192:5140
-#EXTINF:-1 tvg-id="BesTV篮球" tvg-name="BesTV篮球" tvg-logo="https://epg.75969207.xyz:8443/data/icon/BESTV.png" group-title="体育",BesTV篮球
-https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221229269/67227366.smil
