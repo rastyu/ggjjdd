@@ -38,7 +38,7 @@ https://rtp.75969207.xyz:8443/rtp/233.50.201.220:5140
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://epg.75969207.xyz:8443/data/icon/浙江卫视.png" catchup="default" catchup-source="https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221228012/10000100000000060000000000794032_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="卫视",浙江卫视
 https://rtp.75969207.xyz:8443/rtp/233.50.201.100:5140
 #EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://epg.75969207.xyz:8443/data/icon/东方卫视.png" catchup="default" catchup-source="https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221228140/10000100000000060000000002670196_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="卫视",东方卫视
-https://rtp.75969207.xyz:8443/rtp/233.50.201.118:5140
+https://rtp.75969207.xyz:8443/rtp/233.50.201.125:5140
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://epg.75969207.xyz:8443/data/icon/湖南卫视.png" catchup="default" catchup-source="https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221227983/10000100000000060000000000794037_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="卫视",湖南卫视
 https://rtp.75969207.xyz:8443/rtp/233.50.201.103:5140
 #EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://epg.75969207.xyz:8443/data/icon/江苏卫视.png" catchup="default" catchup-source="https://rtp.75969207.xyz:8443/rtsp/220.186.213.205/PLTV/88888913/224/3221228067/10000100000000060000000001063212_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="卫视",江苏卫视
