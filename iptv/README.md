@@ -71,3 +71,7 @@ sleep 1 && curl -X POST -d "Action=channelProgramList&channelId=\7&date=$data" h
 <img width="959" alt="屏幕截图 2024-11-04 121609" src="https://github.com/user-attachments/assets/b6266725-740c-4c62-809a-244f6cdddc7b">
 ## option61
 <img width="962" alt="屏幕截图 2024-11-04 122712" src="https://github.com/user-attachments/assets/1beea36f-0b2d-4750-8599-ff16717f1e75">
+### FCC 快速换台地址
+```
+&fcc=220.186.213.247:8027
+```
