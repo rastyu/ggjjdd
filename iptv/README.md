@@ -1,3 +1,7 @@
+## 组播节目更新地址
+```
+http://192.168.10.5:8023/sub/live/%E6%9C%AC%E5%9C%B0IPTV%E5%8E%9F%E5%A7%8B%E7%BB%84%E6%92%AD?it-token=yyds
+```
 ## 获取节目列表
 ```
 #!/bin/bash
